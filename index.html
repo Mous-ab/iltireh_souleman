@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iltireh Souleiman Abdi | CV</title>
+  <meta name="description" content="CV interactif et portfolio professionnel de Prénom Nom." />
+  
+  <!-- Police moderne (Inter & JetBrains Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  
+  <!-- Feuille de style principale -->
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+
+  <!-- BARRE DE NAVIGATION -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#accueil" class="logo">I<span>.</span>Souleiman Abdi</a>
+      
+      <nav class="nav-links" id="nav-links">
+        <a href="#apropos">À propos</a>
+        <a href="#experience">Expérience</a>
+        <a href="#projets">Projets</a>
+        <a href="#competences">Compétences</a>
+        <a href="#formation">Formation</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Changer le thème" title="Mode sombre / clair">
+          🌓
+        </button>
+        <button id="print-btn" class="btn btn-outline">Exporter PDF</button>
+        <button id="menu-toggle" class="icon-btn mobile-only" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION HERO / PRÉSENTATION -->
+    <section id="accueil" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <div class="status-badge">
+            <span class="status-dot"></span> Disponible pour de nouvelles opportunités
+          </div>
+          <h1>Bonjour, je suis <span class="highlight">Iltireh Souleiman Abdi</span>.</h1>
+          <h2 class="subtitle">Technicien, Etudiant en Genie Maintenance Industrielle</h2>
+          <p class="bio">
+            En cours de Developpement.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">Me contacter</a>
+            <button id="copy-email-btn" class="btn btn-secondary" data-email="prenom.nom@email.com">
+              Copier l'email
+            </button>
+          </div>
+
+          <ul class="social-links">
+            <li><a href="#" target="_blank" rel="noopener">En cours de Developpement ↗</a></li>
+            <li><a href="https://wa.me/212767968594" target="_blank" rel="noopener">Whatsapp ↗</a></li>
+            <li><a href="#" target="_blank" rel="noopener">En cours Developpement↗</a></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-wrapper">
+            <img src="./Iltireh - Portrait professionnel.png" alt="Portrait de Prénom Nom" class="avatar" />
+          </div>
+          <div class="quick-stats">
+            <div class="stat-card">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">Années d'exp.</span>
+            </div>
+            <!-- <div class="stat-card">
+              <span class="stat-number">15+</span>
+              <span class="stat-label">Projets livrés</span>
+            </div> -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GRILLE DE CARTES CLIQUABLES (À placer juste après </section> de #accueil) -->
+    <section class="cards-menu section">
+      <div class="container">
+        <p class="menu-hint">Cliquez sur une carte pour explorer le profil :</p>
+        <div class="bento-grid">
+          <button class="bento-card active" data-target="apropos">
+            <span class="card-icon">👤</span>
+            <h4>À propos</h4>
+            <p>Profil, langues & infos clés</p>
+          </button>
+
+          <button class="bento-card" data-target="experience">
+            <span class="card-icon">💼</span>
+            <h4>Expérience</h4>
+            <p>Parcours & réalisations</p>
+          </button>
+
+          <!-- <button class="bento-card" data-target="projets">
+            <span class="card-icon">🚀</span>
+            <h4>Projets</h4>
+            <p>Réalisations sélectionnées</p>
+          </button> -->
+
+          <button class="bento-card" data-target="competences">
+            <span class="card-icon">⚡</span>
+            <h4>Compétences</h4>
+            <p>Outils & savoir-faire</p>
+          </button>
+
+          <button class="bento-card" data-target="formation">
+            <span class="card-icon">🎓</span>
+            <h4>Formation</h4>
+            <p>Diplômes & certifications</p>
+          </button>
+
+          <button class="bento-card" data-target="contact">
+            <span class="card-icon">✉️</span>
+            <h4>Contact</h4>
+            <p>Envoyer un message</p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION À PROPOS & INFORMATIONS CLÉS -->
+    <section id="apropos" class="section">
+      <div class="container">
+        <h3 class="section-title">À propos</h3>
+        <div class="about-grid">
+          <div class="about-description">
+            <p>
+              Paragraphe détaillant son parcours, sa méthode de travail et sa philosophie professionnelle.
+              Mets en avant ses forces humaines (soft skills) et sa capacité d'adaptation.
+            </p>
+          </div>
+          <ul class="info-list">
+            <li><strong>Localisation :</strong> Safi, Maroc (Mobilité)</li>
+            <li><strong>Langues :</strong> Français</li>
+            <li><strong>Email : </strong>soulemanmed71@gmail.com</li>
+            <li><strong>Téléphone :</strong> +212 (0) 7 67 968 594</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION EXPÉRIENCES PROFESSIONNELLES -->
+    <section id="experience" class="section">
+      <div class="container">
+        <h3 class="section-title">Expérience professionnelle</h3>
+        
+        <div class="timeline">
+          <!-- Expérience 1 -->
+          <article class="timeline-item">
+            <div class="timeline-header">
+              <div>
+                <h4 class="job-title">Stagiaire</h4>
+                <span class="company">OCP · Safi, Maroc</span>
+              </div>
+              <span class="period">Juil. 2026 – Aout 2026</span>
+            </div>
+            <p class="job-summary">
+              Contexte rapide de la mission et de l'équipe.
+            </p>
+            <ul class="achievements">
+              <li>Réalisation concrète avec un résultat chiffré (ex: +30% de performance).</li>
+              <li>Responsabilité technique ou managériale clé assumée au quotidien.</li>
+              <li>Outil ou méthodologie mise en place avec succès.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Compétence 1</span>
+              <span class="tag">Compétence 2</span>
+              <span class="tag">Outil</span>
+            </div>
+          </article>
+
+          <!-- Expérience 2 -->
+          <article class="timeline-item">
+            <div class="timeline-header">
+              <div>
+                <h4 class="job-title">Technicien</h4>
+                <span class="company">GOLDEN Africa · Djibouti, Djibouti</span>
+              </div>
+              <span class="period">Juil. 2023 – Juil. 2025</span>
+            </div>
+            <ul class="achievements">
+              <li>Mission principale et impact sur le produit ou le client.</li>
+              <li>Collaboration inter-équipes et livraison dans les délais.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Compétence A</span>
+              <span class="tag">Compétence B</span>
+            </div>
+          </article>
+
+          <!-- Expérience 2 -->
+          <article class="timeline-item">
+            <div class="timeline-header">
+              <div>
+                <h4 class="job-title">Stagiaire</h4>
+                <span class="company">Ministère de la Santé · Djibouti, Djibouti</span>
+              </div>
+              <span class="period">Nov. 2021 – Déc. 2021</span>
+            </div>
+            <ul class="achievements">
+              <li>Mission principale et impact sur le produit ou le client.</li>
+              <li>Collaboration inter-équipes et livraison dans les délais.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Compétence A</span>
+              <span class="tag">Compétence B</span>
+            </div>
+          </article>
+
+          <!-- Expérience 2 -->
+          <article class="timeline-item">
+            <div class="timeline-header">
+              <div>
+                <h4 class="job-title">Stagiaire</h4>
+                <span class="company">SOMELEC · Djibouti, Djibouti</span>
+              </div>
+              <span class="period">Mars 2021 – Avril 2021</span>
+            </div>
+            <ul class="achievements">
+              <li>Mission principale et impact sur le produit ou le client.</li>
+              <li>Collaboration inter-équipes et livraison dans les délais.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Compétence A</span>
+              <span class="tag">Compétence B</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION PROJETS (Filtrable via JS) -->
+    <!-- <section id="projets" class="section">
+      <div class="container">
+        <div class="section-header-flex">
+          <h3 class="section-title">Projets sélectionnés</h3>
+          <div class="filter-buttons" role="group" aria-label="Filtrer les projets">
+            <button class="filter-btn active" data-filter="all">Tous</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="design">Design</button>
+            <button class="filter-btn" data-filter="autre">Autre</button>
+          </div>
+        </div> -->
+
+        <!-- <div class="projects-grid"> -->
+          <!-- Projet 1 -->
+          <!-- <article class="project-card" data-category="web">
+            <div class="project-content">
+              <span class="project-year">2026</span>
+              <h4>Nom du Projet 1</h4>
+              <p>Description claire du problème résolu et de la solution apportée.</p>
+              <div class="tags">
+                <span class="tag">HTML/CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener">Voir le projet ↗</a>
+              <a href="#" target="_blank" rel="noopener">Code source</a>
+            </div>
+          </article> -->
+
+          <!-- Projet 2 -->
+          <!-- <article class="project-card" data-category="design">
+            <div class="project-content">
+              <span class="project-year">2025</span>
+              <h4>Nom du Projet 2</h4>
+              <p>Description du projet, rôle joué et résultats obtenus.</p>
+              <div class="tags">
+                <span class="tag">UI/UX</span>
+                <span class="tag">Figma</span>
+              </div>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener">Étude de cas ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- SECTION COMPÉTENCES -->
+    <section id="competences" class="section">
+      <div class="container">
+        <h3 class="section-title">Compétences</h3>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h4>Cœur de métier</h4>
+            <div class="tags">
+              <span class="tag">Compétence principale 1</span>
+              <span class="tag">Compétence principale 2</span>
+              <span class="tag">Compétence principale 3</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h4>Outils & Technologies</h4>
+            <div class="tags">
+              <span class="tag">Git</span>
+              <span class="tag">Suite Office / Google</span>
+              <span class="tag">Outil métier</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h4>Savoir-être</h4>
+            <div class="tags">
+              <span class="tag">Travail d'équipe</span>
+              <span class="tag">Résolution de problèmes</span>
+              <span class="tag">Autonomie</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION FORMATION & CERTIFICATIONS -->
+    <section id="formation" class="section">
+      <div class="container">
+        <h3 class="section-title">Formation & Certifications</h3>
+        <div class="education-grid">
+          <div class="edu-card">
+            <span class="period">2021</span>
+            <h4>Certification d'Aptitude Professionnelle (CAP)</h4>
+            <p class="institution">Éléctricité et Bâtiment - Lycée Technique Commerce et Industrielle · Djibouti, Djibouti</p>
+          </div>
+          <div class="edu-card">
+            <span class="period">2024</span>
+            <h4>Baccalauréat</h4>
+            <p class="institution">Lycée Technique Commerce et Industrielle · Djibouti, Djibouti</p>
+          </div>
+          <div class="edu-card">
+            <span class="period">2025 – Présent</span>
+            <h4>Diplôme Universitaire Technique (DUT)</h4>
+            <p class="institution">École Supérieur de Technologie (Université Caddi Ayyad) · Safi, Maroc</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION CONTACT -->
+    <section id="contact" class="section">
+      <div class="container contact-box">
+        <h3>Travaillons ensemble</h3>
+        <p>Un poste à pourvoir ou un projet en tête ? Envoyez un message directement.</p>
+        
+        <form id="contact-form" class="contact-form">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Votre nom" required />
+            <input type="email" name="email" placeholder="Votre email" required />
+          </div>
+          <textarea name="message" rows="4" placeholder="Votre message..." required></textarea>
+          <button type="submit" class="btn btn-primary">Envoyer le message</button>
+          <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIED DE PAGE -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy;<span id="current-year"></span> Iltireh Souleiman Abdi. Tous droits réservés.</p>
+      <a href="#accueil" class="back-to-top">Haut de page ↑</a>
+    </div>
+  </footer>
+
+  <!-- Script principal -->
+  <script type="module" src="./js/main.js"></script>
+  <script type="module" src="./js/ui.js"></script>
+</body>
+</html>
